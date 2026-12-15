@@ -2,10 +2,10 @@
 
 *A bounded inertia count, a common contraction and a four-variable divisor calculation*
 
-**Yi Liu** · [shanghaiafei61@gmail.com](mailto:shanghaiafei61@gmail.com)  
-Preprint · December 2026 · Release `v1.0.0` · *Zenodo DOI: pending preprint upload*
+**Yi Liu** · [shanghaiafei61@gmail.com](mailto:shanghaiafei61@gmail.com) · [ORCID: 0009-0009-7249-8489](https://orcid.org/0009-0009-7249-8489)  
+Preprint · December 2026 · Release `v1.0.0` · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25219262.svg)](https://doi.org/10.5281/zenodo.25219262)
 
-[Preprint PDF (17 pp.)](release/simple_zeros_beyond_unit_band.pdf) · [LaTeX source](release/simple_zeros_beyond_unit_band.tex) · [Markdown](release/simple_zeros_beyond_unit_band.md) · [1-second verifier](release/verify.py) · [SHA256SUMS](release/SHA256SUMS)
+[Zenodo Preprint (DOI)](https://doi.org/10.5281/zenodo.25219262) · [Preprint PDF (17 pp.)](release/simple_zeros_beyond_unit_band.pdf) · [LaTeX source](release/simple_zeros_beyond_unit_band.tex) · [Markdown](release/simple_zeros_beyond_unit_band.md) · [1-second verifier](release/verify.py) · [SHA256SUMS](release/SHA256SUMS)
 
 ---
 
@@ -76,7 +76,7 @@ python3 crosscheck.py
 simple-zeros-beyond-unit-band/
 ├── README.md                              # Overview, reproduction steps, scope, citation
 ├── LICENSE                                # MIT (code) + CC BY 4.0 (manuscript)
-├── CITATION.cff                           # Machine-readable citation metadata
+├── CITATION.cff                           # Machine-readable citation metadata (DOI + ORCID)
 ├── .gitattributes                         # Preserves exact bytes in release/ across all OS
 └── release/                               # Unmodified frozen verification bundle (Release 82.1)
     ├── simple_zeros_beyond_unit_band.pdf  # Canonical 17-page preprint PDF
@@ -91,11 +91,12 @@ simple-zeros-beyond-unit-band/
     └── SHA256SUMS                         # Checksum manifest for the 9 release files
 ```
 
+- **Permanent Zenodo Preprint DOI**: [10.5281/zenodo.25219262](https://doi.org/10.5281/zenodo.25219262) (all-versions Concept DOI: `10.5281/zenodo.25219261`)
 - **Canonical 17-page PDF** (`release/simple_zeros_beyond_unit_band.pdf`) SHA-256:
   ```text
   8f9b434cc4ab0eb4d8880c31a52243378581eb3176d8dc25b6245f348965bf54
   ```
-- **Packaged release archive** (`simple_zeros_beyond_unit_band_v1.0.0.zip`, attached to GitHub Release `v1.0.0`) SHA-256:
+- **Packaged release archive** (`simple_zeros_beyond_unit_band_v1.0.0.zip`, attached to GitHub Release `v1.0.0` and Zenodo) SHA-256:
   ```text
   2bc26b4ffc44ced5aa756125ed1d80a26a6b7fe026e82a5dc3cdf3654de40922
   ```
@@ -119,7 +120,10 @@ Machine-readable metadata is provided in [CITATION.cff](CITATION.cff).
   title        = {Simple zeros on the critical line beyond the unit band},
   year         = {2026},
   month        = dec,
-  howpublished = {Preprint and exact rational verification archive (v1.0.0)},
-  url          = {https://github.com/xbx61/simple-zeros-beyond-unit-band}
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25219262},
+  url          = {https://doi.org/10.5281/zenodo.25219262},
+  note         = {Preprint and exact rational verification archive; GitHub repository: https://github.com/xbx61/simple-zeros-beyond-unit-band}
 }
 ```

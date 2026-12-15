@@ -6,12 +6,22 @@ authors:
   - family-names: "Liu"
     given-names: "Yi"
     email: "shanghaiafei61@gmail.com"
+    orcid: "https://orcid.org/0009-0009-7249-8489"
 version: "1.0.0"
 date-released: "2026-12-15"
+doi: "10.5281/zenodo.25219262"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25219262"
+    description: "Zenodo preprint DOI (version 1.0.0)"
+  - type: doi
+    value: "10.5281/zenodo.25219261"
+    description: "Zenodo concept DOI (all versions)"
 license:
   - MIT
   - CC-BY-4.0
 repository-code: "https://github.com/xbx61/simple-zeros-beyond-unit-band"
+url: "https://doi.org/10.5281/zenodo.25219262"
 keywords:
   - "Riemann zeta function"
   - "simple zeros"
@@ -26,6 +36,9 @@ preferred-citation:
     - family-names: "Liu"
       given-names: "Yi"
       email: "shanghaiafei61@gmail.com"
+      orcid: "https://orcid.org/0009-0009-7249-8489"
   year: 2026
   month: 12
-  notes: "Preprint with exact rational verification archive (v1.0.0)."
+  doi: "10.5281/zenodo.25219262"
+  url: "https://doi.org/10.5281/zenodo.25219262"
+  notes: "Zenodo Preprint (v1.0.0) with exact rational verification archive."
