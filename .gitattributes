@@ -1,0 +1,3 @@
+# Preserve exact checksummed bytes in release/ across Linux, macOS, and Windows
+release/** -text
+* text=auto eol=lf

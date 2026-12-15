@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this preprint or its exact rational verification scripts, please cite it as below."
+title: "Simple zeros on the critical line beyond the unit band"
+type: software
+authors:
+  - family-names: "Liu"
+    given-names: "Yi"
+    email: "shanghaiafei61@gmail.com"
+version: "1.0.0"
+date-released: "2026-12-15"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/xbx61/simple-zeros-beyond-unit-band"
+keywords:
+  - "Riemann zeta function"
+  - "simple zeros"
+  - "critical line"
+  - "analytic number theory"
+  - "mollifier"
+  - "exact rational certificate"
+preferred-citation:
+  type: unpublished
+  title: "Simple zeros on the critical line beyond the unit band: A bounded inertia count, a common contraction and a four-variable divisor calculation"
+  authors:
+    - family-names: "Liu"
+      given-names: "Yi"
+      email: "shanghaiafei61@gmail.com"
+  year: 2026
+  month: 12
+  notes: "Preprint with exact rational verification archive (v1.0.0)."
