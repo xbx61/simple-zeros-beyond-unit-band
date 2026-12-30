@@ -1,26 +1,41 @@
-# Simple zeros on the critical line beyond the unit band
+# More than 67.388236% of the Nontrivial Zeros of the Riemann Zeta Function Are Simple and Lie on the Critical Line
 
-*A bounded inertia count, a common contraction and a four-variable divisor calculation*
+*An Unconditional Bound via Spectral Analysis Beyond the Unit Band (A bounded inertia count, a common contraction and a four-variable divisor calculation)*
 
-**Yi Liu** · [shanghaiafei61@gmail.com](mailto:shanghaiafei61@gmail.com) · [ORCID: 0009-0009-7249-8489](https://orcid.org/0009-0009-7249-8489)  
-Preprint · December 2026 · Release `v1.0.0` · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25219262.svg)](https://doi.org/10.5281/zenodo.25219262)
+**Yi Liu** · [ORCID: 0009-0009-7249-8489](https://orcid.org/0009-0009-7249-8489) · [shanghaiafei61@gmail.com](mailto:shanghaiafei61@gmail.com)  
+Unconditional Preprint · **Version `v1.1.0`** (Original `v1.0.0` posted December 15, 2026) · **MSC 2020:** `11M06`, `11M26` · **arXiv class:** `math.NT`  
+[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25219261.svg)](https://doi.org/10.5281/zenodo.25219261) [![v1.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25219262.svg)](https://doi.org/10.5281/zenodo.25219262)
 
-[Zenodo Preprint (DOI)](https://doi.org/10.5281/zenodo.25219262) · [Preprint PDF (17 pp.)](release/simple_zeros_beyond_unit_band.pdf) · [LaTeX source](release/simple_zeros_beyond_unit_band.tex) · [Markdown](release/simple_zeros_beyond_unit_band.md) · [1-second verifier](release/verify.py) · [SHA256SUMS](release/SHA256SUMS)
+[Zenodo Preprint (Concept DOI)](https://doi.org/10.5281/zenodo.25219261) · [Original v1.0.0 (Dec 15, 2026)](https://doi.org/10.5281/zenodo.25219262) · [Preprint PDF](release/simple_zeros_beyond_unit_band.pdf) · [AMS-LaTeX source](release/simple_zeros_beyond_unit_band.tex) · [Markdown](release/simple_zeros_beyond_unit_band.md) · [1-second rational verifier](release/verify.py) · [SHA256SUMS](release/SHA256SUMS)
 
 ---
 
-## Overview
+## Main Unconditional Result
 
-For nontrivial zeros of the Riemann zeta function with positive imaginary part up to height $T$, let $N(T)$ count all nontrivial zeros with multiplicity and let $N_s(T)$ count those lying on the critical line $\Re s = 1/2$ with multiplicity **one**. Put $\kappa_s = \liminf_{T \to \infty} N_s(T)/N(T)$.
+Let $N(T)$ count all nontrivial zeros of the Riemann zeta function $\zeta(s)$ with $0 < \Im\rho \le T$ **with multiplicity**, and let $N_s(T)$ count those lying on the critical line $\Re s = 1/2$ with multiplicity **one**. Put
+$$\kappa_s \;=\; \liminf_{T \to \infty} \frac{N_s(T)}{N(T)}.$$
 
-This repository contains the complete 17-page preprint and an exact, zero-dependency Python verifier establishing two **unconditional** lower bounds for $\kappa_s$. Neither bound assumes the Riemann Hypothesis, the GUE conjecture, or a prime-pair conjecture.
+This repository provides the complete self-contained preprint and a zero-dependency Python verifier proving **unconditionally** (assuming **neither** the Riemann Hypothesis, **nor** the GUE conjecture, **nor** any prime-pair conjecture) that:
 
-| Result | Maximum mollifier length | Exact certified rational lower endpoint | Decimal lower bound | Moment input |
-| --- | --- | --- | --- | --- |
-| **Theorem A** | ≤ T<sup>0.499</sup> | `336510186426398389403664213710102591 / 500000000000000000000000000000000000` | > 67.302037% (`0.673020372852...`) | Functional equation and separated frequencies (no long-mollifier dispersion theorem) |
-| **Theorem B** | ≤ T<sup>0.570</sup> | `84235295969786888843313015946892319 / 125000000000000000000000000000000000` | > 67.388236% (`0.673882367758...`) | Pratt–Robles ([arXiv:1706.04593v3](https://arxiv.org/abs/1706.04593v3), Theorem 1.2, last case; *Res. Number Theory* **4**, Art. 9, 2018) |
+- **Theorem B (longer mollifier, $\le T^{0.570}$):** **$\kappa_s > 67.388236\%$** (`84235295969786888843313015946892319 / 125000000000000000000000000000000000 = 0.6738823677582951...`)
+- **Theorem A (short mollifier, $\le T^{0.499}$, no long-mollifier dispersion theorem):** **$\kappa_s > 67.302037\%$** (`336510186426398389403664213710102591 / 500000000000000000000000000000000000 = 0.6730203728527967...`)
 
-On the same unconditional numerator and denominator convention ($N_s(T)/N(T)$ without assuming RH), Knausgård ([arXiv:2610.08965](https://arxiv.org/abs/2610.08965), Theorem 1.3) gives $1669159/2478195 = 0.67353820018\ldots$; Theorem B improves this unconditionally by more than $0.000344167576$. *(This work is strictly unconditional and is distinct from RH-conditional or RH-replayed formalizations.)*
+### Same-Convention Unconditional Comparison ($N_s(T)/N(T)$, Zero RH)
+
+| Unconditional Work | Spectral / Mollifier Regime | Unconditional Lower Bound on $\kappa_s$ | Reference / Moment Input |
+| :--- | :--- | :---: | :--- |
+| Alpöge–Furman (2026) | Unit band $[-1, 1]$ | `> 67.250070%` ($\tfrac32 - \tfrac1{\sqrt2}\cot\tfrac1{\sqrt2}$) | [arXiv:2608.13637](https://arxiv.org/abs/2608.13637) |
+| **Yi Liu — Theorem A (2026)** | Beyond unit band, mollifier $\le T^{0.499}$ | **`> 67.302037%`** | Functional equation & separated frequencies (no dispersion theorem) |
+| Knausgård (2026) | Beyond unit band | `67.353820%` (`1669159/2478195`) | [arXiv:2610.08965](https://arxiv.org/abs/2610.08965), Theorem 1.3 |
+| **Yi Liu — Theorem B (2026)** | Beyond unit band, mollifier $\le T^{0.570}$ | **`> 67.388236%`** (**`+0.034416 pp`** over Knausgård) | Pratt–Robles ([arXiv:1706.04593v3](https://arxiv.org/abs/1706.04593v3), Thm 1.2, last case; *Res. Number Theory* **4**, Art. 9, 2018) |
+
+> **Scope clarification:** All bounds above are **100% unconditional** and are strictly distinct from RH-conditional or RH-replayed pair-correlation bounds.
+
+---
+
+## Abstract
+
+We prove unconditionally that more than 67.388236% of the nontrivial zeros of the Riemann zeta function are simple and lie on the critical line $\Re s = 1/2$, where the denominator $N(T)$ counts all nontrivial zeros with multiplicity. Using the same bounded-inertia spectral inequality beyond the unit band $[-1, 1]$, Theorem A establishes $\kappa_s > 67.302037\%$ with a short mollifier of length at most $T^{0.499}$ (requiring no long-mollifier dispersion theorem), and Theorem B establishes $\kappa_s > 67.388236\%$ using the shifted twisted second moment of Pratt and Robles at length at most $T^{0.570}$. On the same unconditional convention, Theorem B improves upon the unit-band bound $>67.25007\%$ of Alpöge–Furman and the beyond-unit-band bound $1669159/2478195 \approx 67.35382\%$ of Knausgård (Theorem 1.3). We bound the contribution of two opposite corners of a self-adjoint operator by a function of their singular values; a smooth-cutoff divisor identity, a weighted common contraction, and equal-ratio grouping reduce the estimates to integrals involving four divisor variables with atomic mass at the inner join. Neither bound assumes the Riemann hypothesis, the GUE conjecture, or a prime-pair conjecture. A zero-dependency Python script checks all finite inequalities in Section 6 in about one second using exact integer and rational arithmetic only.
 
 ---
 
@@ -34,11 +49,9 @@ On the same unconditional numerator and denominator convention ($N_s(T)/N(T)$ wi
 
 ---
 
-## One-Second Reproduction (Standard Library Only)
+## One-Second Reproduction (Python Standard Library Only)
 
-The `release/` directory contains the unmodified frozen verification bundle (archived as `Release 82.1` in `release/SHA256SUMS`), isolated from Git metadata and top-level repository files so `verify.py` validates every file strictly across Linux, macOS, and Windows (`.gitattributes` freezes exact bytes inside `release/`).
-
-With Python 3.9 or later and assertions enabled:
+With Python 3.9+ and assertions enabled:
 
 ```bash
 git clone https://github.com/xbx61/simple-zeros-beyond-unit-band.git
@@ -46,16 +59,13 @@ cd simple-zeros-beyond-unit-band/release
 python3 verify.py
 ```
 
-`verify.py` uses **only the Python standard library**, runs in roughly **one second**, and exits with code `0` after checking:
-
-- SHA-256 digests of all 9 files in `release/SHA256SUMS` and absence of extra files in `release/`;
+`verify.py` uses **only the Python standard library**, runs in **~1 second**, and exits with code `0` after checking:
+- SHA-256 digests of all 9 files in `release/SHA256SUMS` and absence of extra files;
 - AST inspection of `verify.py` and `cert_geo815g.py` confirming zero floating-point or complex literals;
 - Exact integer/rational reproduction of `exact.log`, all 38 printed table entries, and both exact endpoint fractions;
-- Independent bounds from the rounded table, the coefficient identity through $4096$, and auxiliary rational checks.
+- Independent bounds from the rounded table, the five-term divisor coefficient identity through `4096`, and auxiliary rational checks.
 
-### Optional Numerical Cross-Check
-
-With NumPy installed, run the independent 24- and 48-point Gauss–Legendre quadrature diagnostic inside `release/` (floating-point arithmetic plays no role in the proof):
+Optional independent numerical check (NumPy 24-/48-point Gauss–Legendre quadrature; plays no role in the proof):
 
 ```bash
 python3 crosscheck.py
@@ -63,43 +73,40 @@ python3 crosscheck.py
 
 ---
 
-## Analytic Scope and Verification Boundary
+## Version History, Scope & AI-Assisted Research Disclosure
 
-- **Machine-checked by `verify.py`**: All finite integer and rational inequalities in Section 6, the 38 table values, the exact rational lower endpoints, and the file integrity manifest.
-- **Human-readable analytic proof**: Sections 2–5 and the Appendix are classical analytic arguments. They have **not** yet undergone external journal peer review and have **not** been formalized in Lean 4. Independent evaluation of the height limits, operator inequalities, and invocation of Pratt–Robles Theorem 1.2 requires reading the preprint.
+- **`v1.1.0` (December 30, 2026 — current)**: Updates only the title, abstract, literature comparison table, and bibliographic metadata for clarity and discoverability. **All mathematical proofs (Sections 1–6 and Appendix), all 38 table values, both exact rational endpoints, and all five verification/log files (`cert_geo815g.py`, `verify.py`, `crosscheck.py`, `exact.log`, `crosscheck.log`) are byte-for-byte identical to `v1.0.0`.**
+- **`v1.0.0` (December 15, 2026 — original timestamp anchor, Git tag `v1.0.0`, Zenodo DOI [10.5281/zenodo.25219262](https://doi.org/10.5281/zenodo.25219262))**: Original release (*Simple zeros on the critical line beyond the unit band*). Original PDF SHA-256: `8f9b434cc4ab0eb4d8880c31a52243378581eb3176d8dc25b6245f348965bf54`; original ZIP SHA-256: `2bc26b4ffc44ced5aa756125ed1d80a26a6b7fe026e82a5dc3cdf3654de40922`.
+- **Verification boundary**: `verify.py` machine-checks all finite rational inequalities in Section 6 and the file manifest. Sections 2–5 and the Appendix are human-readable analytic proofs (preprint; not yet externally peer-reviewed and not formalized in Lean 4).
+- **AI-assisted research disclosure**: AI language models were used as computational, verification, and drafting assistants under the sole authorship, mathematical direction, and responsibility of the human author (**Yi Liu**, ORCID `0009-0009-7249-8489`).
 
 ---
 
-## Repository Layout and Canonical File Digests
+## Repository Layout & Canonical v1.1.0 Digests
 
 ```text
 simple-zeros-beyond-unit-band/
-├── README.md                              # Overview, reproduction steps, scope, citation
+├── README.md                              # Overview, comparison table, reproduction, disclosure, citation
 ├── LICENSE                                # MIT (code) + CC BY 4.0 (manuscript)
-├── CITATION.cff                           # Machine-readable citation metadata (DOI + ORCID)
+├── CITATION.cff                           # Machine-readable citation metadata (DOI + ORCID + MSC)
 ├── .gitattributes                         # Preserves exact bytes in release/ across all OS
-└── release/                               # Unmodified frozen verification bundle (Release 82.1)
-    ├── simple_zeros_beyond_unit_band.pdf  # Canonical 17-page preprint PDF
-    ├── simple_zeros_beyond_unit_band.tex  # Self-contained AMS-LaTeX source
-    ├── simple_zeros_beyond_unit_band.md   # Markdown source
-    ├── cert_geo815g.py                    # Exact integer/rational certificate (stdlib only)
-    ├── verify.py                          # Master offline verifier (stdlib only)
-    ├── crosscheck.py                      # Optional NumPy Gauss quadrature check
-    ├── exact.log                          # Deterministic rational reference output
-    ├── crosscheck.log                     # Reference numerical diagnostic output
-    ├── README.md                          # Release-level verification notes
-    └── SHA256SUMS                         # Checksum manifest for the 9 release files
+└── release/                               # Self-verifying release bundle (v1.1.0; proofs/code byte-identical to v1.0.0)
+    ├── simple_zeros_beyond_unit_band.pdf  # Canonical typeset preprint PDF (v1.1.0)
+    ├── simple_zeros_beyond_unit_band.tex  # Self-contained AMS-LaTeX source (v1.1.0)
+    ├── simple_zeros_beyond_unit_band.md   # Markdown source (v1.1.0)
+    ├── cert_geo815g.py                    # Exact integer/rational certificate (unchanged from v1.0.0)
+    ├── verify.py                          # Master offline verifier (unchanged from v1.0.0)
+    ├── crosscheck.py                      # Optional NumPy quadrature check (unchanged from v1.0.0)
+    ├── exact.log                          # Deterministic rational reference output (unchanged from v1.0.0)
+    ├── crosscheck.log                     # Reference numerical diagnostic output (unchanged from v1.0.0)
+    ├── README.md                          # Release-level verification notes (v1.1.0)
+    └── SHA256SUMS                         # Checksum manifest for the 9 release files (v1.1.0)
 ```
 
-- **Permanent Zenodo Preprint DOI**: [10.5281/zenodo.25219262](https://doi.org/10.5281/zenodo.25219262) (all-versions Concept DOI: `10.5281/zenodo.25219261`)
-- **Canonical 17-page PDF** (`release/simple_zeros_beyond_unit_band.pdf`) SHA-256:
-  ```text
-  8f9b434cc4ab0eb4d8880c31a52243378581eb3176d8dc25b6245f348965bf54
-  ```
-- **Packaged release archive** (`simple_zeros_beyond_unit_band_v1.0.0.zip`, attached to GitHub Release `v1.0.0` and Zenodo) SHA-256:
-  ```text
-  2bc26b4ffc44ced5aa756125ed1d80a26a6b7fe026e82a5dc3cdf3654de40922
-  ```
+- **Zenodo Concept DOI (all versions)**: [10.5281/zenodo.25219261](https://doi.org/10.5281/zenodo.25219261)
+- **Original v1.0.0 DOI (Dec 15, 2026)**: [10.5281/zenodo.25219262](https://doi.org/10.5281/zenodo.25219262)
+- **Canonical v1.1.0 PDF** (`release/simple_zeros_beyond_unit_band.pdf`) SHA-256: `9d0f94bed77763e52925c142e5351f5eeb12b63beb518429c675d64accb7399e`
+- **Packaged v1.1.0 archive** (`simple_zeros_beyond_unit_band_v1.1.0.zip`) SHA-256: `6a0739ddd56d86715ba9e6950aaff69ef9fa06232e75254100fb76c96faf82e8`
 
 ---
 
@@ -117,13 +124,13 @@ Machine-readable metadata is provided in [CITATION.cff](CITATION.cff).
 ```bibtex
 @misc{liu2026simplezeros,
   author       = {Yi Liu},
-  title        = {Simple zeros on the critical line beyond the unit band},
+  title        = {More than 67.388236\% of the Nontrivial Zeros of the Riemann Zeta Function Are Simple and Lie on the Critical Line: An Unconditional Bound via Spectral Analysis Beyond the Unit Band},
   year         = {2026},
   month        = dec,
   publisher    = {Zenodo},
-  version      = {1.0.0},
-  doi          = {10.5281/zenodo.25219262},
-  url          = {https://doi.org/10.5281/zenodo.25219262},
-  note         = {Preprint and exact rational verification archive; GitHub repository: https://github.com/xbx61/simple-zeros-beyond-unit-band}
+  version      = {1.1.0},
+  doi          = {10.5281/zenodo.25219261},
+  url          = {https://doi.org/10.5281/zenodo.25219261},
+  note         = {Unconditional preprint v1.1.0 (original v1.0.0 posted December 15, 2026, DOI 10.5281/zenodo.25219262) and exact rational verification archive; GitHub: https://github.com/xbx61/simple-zeros-beyond-unit-band}
 }
 ```

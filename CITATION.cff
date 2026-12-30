@@ -1,37 +1,41 @@
 cff-version: 1.2.0
 message: "If you use this preprint or its exact rational verification scripts, please cite it as below."
-title: "Simple zeros on the critical line beyond the unit band"
+title: "More than 67.388236% of the Nontrivial Zeros of the Riemann Zeta Function Are Simple and Lie on the Critical Line: An Unconditional Bound via Spectral Analysis Beyond the Unit Band"
 type: software
 authors:
   - family-names: "Liu"
     given-names: "Yi"
     email: "shanghaiafei61@gmail.com"
     orcid: "https://orcid.org/0009-0009-7249-8489"
-version: "1.0.0"
-date-released: "2026-12-15"
-doi: "10.5281/zenodo.25219262"
+version: "1.1.0"
+date-released: "2026-12-30"
+doi: "10.5281/zenodo.25219261"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25219262"
-    description: "Zenodo preprint DOI (version 1.0.0)"
-  - type: doi
     value: "10.5281/zenodo.25219261"
-    description: "Zenodo concept DOI (all versions)"
+    description: "Zenodo concept DOI (all versions; canonical reference)"
+  - type: doi
+    value: "10.5281/zenodo.25219262"
+    description: "Zenodo preprint DOI (version 1.0.0, December 15, 2026)"
 license:
   - MIT
   - CC-BY-4.0
 repository-code: "https://github.com/xbx61/simple-zeros-beyond-unit-band"
-url: "https://doi.org/10.5281/zenodo.25219262"
+url: "https://doi.org/10.5281/zenodo.25219261"
 keywords:
   - "Riemann zeta function"
   - "simple zeros"
   - "critical line"
+  - "unconditional lower bound"
   - "analytic number theory"
+  - "spectral analysis"
   - "mollifier"
   - "exact rational certificate"
+  - "MSC 11M06"
+  - "MSC 11M26"
 preferred-citation:
   type: unpublished
-  title: "Simple zeros on the critical line beyond the unit band: A bounded inertia count, a common contraction and a four-variable divisor calculation"
+  title: "More than 67.388236% of the Nontrivial Zeros of the Riemann Zeta Function Are Simple and Lie on the Critical Line: An Unconditional Bound via Spectral Analysis Beyond the Unit Band"
   authors:
     - family-names: "Liu"
       given-names: "Yi"
@@ -39,6 +43,6 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0009-7249-8489"
   year: 2026
   month: 12
-  doi: "10.5281/zenodo.25219262"
-  url: "https://doi.org/10.5281/zenodo.25219262"
-  notes: "Zenodo Preprint (v1.0.0) with exact rational verification archive."
+  doi: "10.5281/zenodo.25219261"
+  url: "https://doi.org/10.5281/zenodo.25219261"
+  notes: "Unconditional Preprint v1.1.0 (original v1.0.0 posted December 15, 2026, DOI 10.5281/zenodo.25219262) with exact rational verification archive."

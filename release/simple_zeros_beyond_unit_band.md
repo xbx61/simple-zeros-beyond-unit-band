@@ -1,14 +1,14 @@
-# Simple zeros on the critical line beyond the unit band
+# More than 67.388236% of the Nontrivial Zeros of the Riemann Zeta Function Are Simple and Lie on the Critical Line
 
-**A bounded inertia count, a common contraction and a four-variable divisor calculation**
+**An Unconditional Bound via Spectral Analysis Beyond the Unit Band: A bounded inertia count, a common contraction and a four-variable divisor calculation**
 
-**Yi Liu**  
+**Yi Liu** ([ORCID: 0009-0009-7249-8489](https://orcid.org/0009-0009-7249-8489))  
 [shanghaiafei61@gmail.com](mailto:shanghaiafei61@gmail.com)  
-Preprint · December 2026
+Preprint v1.1.0 · December 2026 (v1.0.0 posted December 15, 2026; DOI `10.5281/zenodo.25219261`)
 
 ## Abstract
 
-We study the lower limiting proportion of nontrivial zeros of the Riemann zeta function that are simple and lie on the critical line. The denominator counts all nontrivial zeros with multiplicity. Theorem A gives a proportion $>67.302037\%$ using a mollifier of length at most $T^{0.499}$. Theorem B gives a proportion $>67.388236\%$ using the shifted twisted second moment of Pratt and Robles at length at most $T^{0.570}$. We bound the contribution of two opposite corners of a self-adjoint operator by a function of their singular values. A divisor identity and a common contraction reduce the resulting estimates to integrals involving four divisor variables. Neither bound assumes the Riemann hypothesis, the GUE conjecture or a prime-pair conjecture. A Python script checks the finite inequalities in about one second using only integer and rational arithmetic and the standard library.
+We prove **unconditionally** that more than $67.388236\%$ of the nontrivial zeros of the Riemann zeta function are simple and lie on the critical line $\Re s=1/2$, where the denominator $N(T)$ counts all nontrivial zeros with multiplicity. Using the same bounded-inertia spectral inequality beyond the unit band $[-1,1]$, **Theorem A** establishes $\kappa_s>67.302037\%$ with a short mollifier of length at most $T^{0.499}$ (requiring no long-mollifier dispersion theorem), and **Theorem B** establishes $\kappa_s>67.388236\%$ using the shifted twisted second moment of Pratt and Robles at length at most $T^{0.570}$. On the same unconditional convention, Theorem B improves upon the unit-band bound $>67.25007\%$ of Alpöge–Furman [AF] and the beyond-unit-band bound $1669159/2478195\approx 67.35382\%$ of Knausgård [K, Theorem 1.3]. We bound the contribution of two opposite corners of a self-adjoint operator by a function of their singular values; a smooth-cutoff divisor identity, a weighted common contraction, and equal-ratio grouping reduce the estimates to integrals involving four divisor variables with atomic mass at the inner join. Neither bound assumes the Riemann hypothesis, the GUE conjecture, or a prime-pair conjecture. A zero-dependency Python script verifies all finite inequalities in Section 6 in about one second using exact integer and rational arithmetic only. *Version & AI disclosure:* v1.1.0 updates only the title, abstract, and bibliographic metadata of v1.0.0 (December 15, 2026; DOI `10.5281/zenodo.25219262`); all proofs (Sections 1–6 and Appendix) and verification code are unchanged. AI language models assisted with computation, verification, and drafting under the sole authorship and responsibility of the human author. **MSC 2020:** 11M06, 11M26.
 
 ## 1. Statements and scope
 
@@ -611,6 +611,7 @@ The endpoint is a limit in the derivative test space. Multiplying a primitive wi
 
 ## References
 
+- [AF] Levent Alpöge and Ralph Furman (2026). *More than two-thirds of the zeros of the Riemann zeta function are simple and on the critical line*. [arXiv:2608.13637](https://arxiv.org/abs/2608.13637).
 - [K] Kristian Muri Knausgård (2026). *More than 83.9% of the zeros of the Riemann zeta function are distinct and more than 67.35% are simple and on the critical line*. [arXiv 2610.08965](https://arxiv.org/abs/2610.08965), Theorem 1.3.
 - [PR] Kyle Pratt and Nicolas Robles. *Perturbed moments and a longer mollifier for critical zeros of $\zeta$*. [Research in Number Theory **4**, article 9 (2018)](https://doi.org/10.1007/s40993-018-0103-4). We use [arXiv:1706.04593v3](https://arxiv.org/abs/1706.04593v3) (1 June 2018), (1.6), Theorem 1.2 (last case, pp. 3–4) and Remark 1.3. The acknowledgments on p. 21 credit Roger Heath-Brown for identifying a misprint in the earlier theorem statement.
 - E. C. Titchmarsh, revised by D. R. Heath-Brown, *The Theory of the Riemann Zeta-Function*, second edition. Classical zeta estimates and zero counting.
